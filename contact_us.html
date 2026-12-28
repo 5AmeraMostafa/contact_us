@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Amira Mostafa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="contact">
+
+        <h1 class="contact-title">Contact us</h1>
+
+        <section class="contact-info">
+            <div class="info-block">
+                <h2>Address</h2>
+                <p>Assiut, Egypt</p>
+            </div>
+
+            <div class="info-block">
+                <h2>Customer Support</h2>
+                <p>E-mail: <a href="mailto:ameragoda60@gmail.com">ameragoda60@gmail.com</a></p>
+            </div>
+
+            <div class="info-block">
+                <h2>Elsewhere</h2>
+                <p class="socials">
+                    <a href="https://github.com/5AmeraMostafa" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </p>
+            </div>
+        </section>
+
+        <form class="contact-form" action="#" method="post">
+            <div class="field-row">
+                <div class="field">
+                    <label for="name">Your Name (required)</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+                <div class="field">
+                    <label for="email">Your Email (required)</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="field">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject">
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="7"></textarea>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit">Send</button>
+            </div>
+        </form>
+
+    </main>
+</body>
+</html>
