@@ -6,7 +6,7 @@ Written as part of my front-end practice during the DEPI training programme (202
 
 ## What is in here
 
-- `contact_us.html` - the page
+- `index.html` - the page
 - `style.css` - the styles
 
 ## What it does
@@ -18,7 +18,7 @@ Written as part of my front-end practice during the DEPI training programme (202
 
 ## Running it
 
-Open `contact_us.html` in a browser.
+Open `index.html` in a browser, or use the live version at https://5ameramostafa.github.io/contact_us/
 
 Or serve the folder:
 
@@ -26,7 +26,7 @@ Or serve the folder:
 python3 -m http.server 8000
 ```
 
-then open http://localhost:8000/contact_us.html
+then open http://localhost:8000/index.html
 
 ## Note
 
